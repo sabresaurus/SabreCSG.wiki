@@ -1,1 +1,1 @@
-![SabreCSG Logo](images/sidebar-sabrecsg-logo.png)
+[![SabreCSG Logo](images/sidebar-sabrecsg-logo.png)](https://github.com/sabresaurus/SabreCSG/wiki)
