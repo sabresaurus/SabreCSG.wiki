@@ -1,0 +1,1 @@
+![SabreCSG Logo](images/sidebar-sabrecsg-logo.png)
