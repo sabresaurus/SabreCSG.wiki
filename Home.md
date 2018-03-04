@@ -4,12 +4,13 @@ SabreCSG is a set of level design tools for building complex levels quickly insi
 
 Using Constructive Solid Geometry techniques SabreCSG allows you to add and subtract brushes to create great levels without needing to understand 3D art packages.
 
-  |  
+| | |
 | --- | --- |
-| <img align="left" src="http://sabrecsg.com/wp-content/uploads/2014/11/BottomScreen-700x550.png"> | **ADD AND SUBTRACT BRUSHES TOGETHER TO MAKE GREAT PLAY SPACES** |
+| <img src="http://sabrecsg.com/wp-content/uploads/2014/11/BottomScreen-700x550.png"> | **ADD AND SUBTRACT BRUSHES TOGETHER TO MAKE GREAT PLAY SPACES** <p>Boolean brushes allow you to add and subtract arbitrary shapes together to rapidly create walls, rooms or carve out doors and windows. The brushes are used as a template for building the final geometry allowing you unprecedented flexibility for making minor tweaks or big changes simply by modifying the brushes.</p> |
 
+wat
+| --- |
 
-## ADD AND SUBTRACT BRUSHES TOGETHER TO MAKE GREAT PLAY SPACES
 Boolean brushes allow you to add and subtract arbitrary shapes together to rapidly create walls, rooms or carve out doors and windows. The brushes are used as a template for building the final geometry allowing you unprecedented flexibility for making minor tweaks or big changes simply by modifying the brushes.
 
  
