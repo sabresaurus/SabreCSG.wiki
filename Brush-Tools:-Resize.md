@@ -11,4 +11,5 @@ Prior to editing a brush, it is necessary to select it. With the Resize tool, th
 
 <p align="center">
 <img src="images/brush-tools-resize-2.gif" />
+<i>Cycling the selection by clicking repeatedly</i>
 </p>
