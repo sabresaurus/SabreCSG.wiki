@@ -1,4 +1,4 @@
 [![SabreCSG Logo](images/sidebar-sabrecsg-logo.png)](https://github.com/sabresaurus/SabreCSG/wiki)
 
 **Brush Tools**
-* [Resize](../Brush-Tools:-Resize)
+* [Resize](./Brush-Tools:-Resize)
