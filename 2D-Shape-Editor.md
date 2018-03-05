@@ -11,7 +11,7 @@ As this tool was inspired by Unreal Editor any old tutorials you find on the web
 
 **_Smeer Kat - Unreal Editor 2 Tutorial - 2D Shape Editor - YouTube_ - [Visit](https://www.youtube.com/watch?v=0s9TTUZ48pQ)**
 
-**_Smeer Kat - Unreal Editor 2 Tutorial - Advanced Doors - UT99 - YouTube_ - [Visit](https://www.youtube.com/watch?v=zXRbp8N803A)**
+**_Smeer Kat - Unreal Editor 2 Tutorial - Advanced Doors - YouTube_ - [Visit](https://www.youtube.com/watch?v=zXRbp8N803A)**
 
 **_Der 2D Shape Editor_ - [Visit](http://www.unrealed.info/index.php?view=der-2d-shape-editor)** (German)
 
