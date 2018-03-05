@@ -15,3 +15,4 @@
 * [Brush Properties](./Brush-Properties)
 * [Toolbar](./Toolbar)
 * [Keyboard Shortcuts](./Keyboard-Shortcuts)
+* [FAQ](./FAQ)
