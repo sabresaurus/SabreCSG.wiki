@@ -1,5 +1,3 @@
-# Usage
-
 ### How does SabreCSG compare to mesh approaches?
 
 They’re different approaches to level design. With CSG you’re building with volumes, with mesh based approaches you’re building edges and geometry by hand. For example if you’re creating a building with some corridors in, with CSG you’d add a brush for the building then subtract some brushes for rooms and doorways.
