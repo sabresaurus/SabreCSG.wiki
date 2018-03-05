@@ -9,3 +9,4 @@
 **Resources**
 * [Build Settings](./Build-Settings)
 * [Brush Properties](./Brush-Properties)
+* [Toolbar](./Toolbar)
