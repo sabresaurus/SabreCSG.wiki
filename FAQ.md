@@ -10,7 +10,7 @@ There’s a [great video](https://www.youtube.com/watch?v=6ubu76gEvM8) by Joe Wi
 
 SabreCSG supports exporting to the widely support OBJ format, to export select the CSG Model and click the Export OBJ button on the Inspector. This is a great way to prototype level geometry that can be used with external tools, if you need to tie in modelled assets or sculpted geometry too.
 
-### Is It Possible To Procedurally Generate Offline Levels?
+### Is it possible to procedurally generate offline levels?
 
 Absolutely, SabreCSG follows Unity’s model of scripts and game objects. Every brush is attached to a game object, allowing you to duplicate brushes and modify brush properties programatically at editor time. In fact we have a quick guide to doing just this which you can find [here](http://sabrecsg.com/coding-with-sabrecsg/).
 
