@@ -3,3 +3,4 @@
 **Brush Tools**
 * [Resize](./Brush-Tools-Resize)
 * [Vertex](./Brush-Tools-Vertex)
+* [Face](./Brush-Tools-Face)
