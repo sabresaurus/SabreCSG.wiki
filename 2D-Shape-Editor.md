@@ -24,11 +24,11 @@ The 2D Shape Editor is a versatile tool to create complex 3D brushes out of 2D s
 | <img src="images/2d-shape-editor/ShapeEditorSegmentLinear.png" /> | Makes selected segments linear. | L |
 | <img src="images/2d-shape-editor/ShapeEditorSegmentBezier.png" /> | Makes selected segments bezier curves. | B |
 | <img src="images/2d-shape-editor/ShapeEditorSegmentBezierDetail.png" /> | Sets the bezier curve detail for selected segments. | D |
-| <img src="images/2d-shape-editor/ShapeEditorCreatePolygon.png" /> | Creates a flat polygon. | 1 or SHIFT + 1 to skip popup |
-| <img src="images/2d-shape-editor/ShapeEditorExtrudeRevolve.png" /> | Revolves the shape around the pivot. | 2 or SHIFT + 2 to skip popup |
-| <img src="images/2d-shape-editor/ShapeEditorExtrudeShape.png" /> | Extrudes the shape. | 3 or SHIFT + 3 to skip popup |
-| <img src="images/2d-shape-editor/ShapeEditorExtrudePoint.png" /> | Extrude shape to a point. | 4 or SHIFT + 4 to skip popup |
-| <img src="images/2d-shape-editor/ShapeEditorExtrudeBevel.png" /> | Extrude shape to a point but capped. | 5 or SHIFT + 5 to skip popup |
+| <img src="images/2d-shape-editor/ShapeEditorCreatePolygon.png" /> | Creates a flat polygon (NoCSG only). | 1 or SHIFT + 1 to skip popup |
+| <img src="images/2d-shape-editor/ShapeEditorExtrudeRevolve.png" /> | Revolve the shape around the pivot. | 2 or SHIFT + 2 to skip popup |
+| <img src="images/2d-shape-editor/ShapeEditorExtrudeShape.png" /> | Extrude the shape. | 3 or SHIFT + 3 to skip popup |
+| <img src="images/2d-shape-editor/ShapeEditorExtrudePoint.png" /> | Extrude the shape to a point. | 4 or SHIFT + 4 to skip popup |
+| <img src="images/2d-shape-editor/ShapeEditorExtrudeBevel.png" /> | Extrude the shape to a point but capped to cause a trapezoid. | 5 or SHIFT + 5 to skip popup |
 
 # Arch Example
 
