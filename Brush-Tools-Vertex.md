@@ -4,7 +4,7 @@ Most interesting level geometry has more angles to it than are possible with Res
 
 <p align="center"><img src="images/brush-tools-vertex-1.png" /></p>
 
-# Selecting and Deselecting (vertex, edge, marquee)
+# Selecting and Deselecting
 
 Selecting a brush in Vertex mode is similar to how selection works in Resize mode. You can select a brush behind another brush by clicking repeatedly and cycling through the brushes at that position. However, because Vertex mode let you select edges and vertices, if you try to cycle through multiple brushes, you may instead accidentally select part of a brush. Because of this, sometimes it is easier to move the camera and select a brush than to try cycling through a series of brushes to select the one you want. Sometimes it may also be faster to use Resize mode for selection, and then Vertex mode for editing. To deselect part of a brush without deselecting the brush, you can click one of the brush’s faces.
 
