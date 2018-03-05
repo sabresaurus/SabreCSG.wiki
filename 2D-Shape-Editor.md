@@ -3,6 +3,18 @@ The 2D Shape Editor is a versatile tool to create complex 3D brushes out of 2D s
 <p align="center"><img src="images/2d-shape-editor/2d-shape-editor.png" /></p>
 <p align="center"><i>The 2D Shape Editor window</i></p>
 
+# UnrealEd Tutorials
+
+As this tool was inspired by Unreal Editor any old tutorials you find on the web will likely work for the SabreCSG 2D Shape Editor.
+
+**_Machismo 2D Shape Editor Tutorial_ - [Visit](http://web.archive.org/web/20011016152300/http://www.unrealism.com/unrealedmax/2dshapes.shtml)**
+
+**_Smeer Kat - Unreal Editor 2 Tutorial - 2D Shape Editor - YouTube_ - [Visit](https://www.youtube.com/watch?v=0s9TTUZ48pQ)**
+
+**_Smeer Kat - Unreal Editor 2 Tutorial - Advanced Doors - UT99 - YouTube_ - [Visit](https://www.youtube.com/watch?v=zXRbp8N803A)**
+
+**_Der 2D Shape Editor_ - [Visit](http://www.unrealed.info/index.php?view=der-2d-shape-editor)** (German)
+
 # Toolbar Icons
 
 | Icon | Description | Keyboard Shortcut
