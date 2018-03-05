@@ -2,11 +2,11 @@
 
 To access the settings used for building CSG brushes into meshes, select the CSGModel in the Unity’s Hierarchy view. You will then see the CSG Model component on the inspector, with a fold for build settings. In the build settings you’ll see a list of check boxes. These allow you to change some of the parameters used by SabreCSG. Note that changing these settings requires a rebuild for the final meshes to be updated.
 
-**Generate Lightmap UVs** – enable this to used baked lighting with the built meshes
+**Generate Lightmap UVs** – enable this to used baked lighting with the built meshes.
 
 **Recalculate Normals** – enable this to force Unity to recalculate the normals after mesh generation from each triangle. This is rarely needed and enabling this will make all built geometry faceted.
 
-**Generate Tangents** – must be enabled for standard bump mapping shaders
+**Generate Tangents** – must be enabled for standard bump mapping shaders.
 
 **Generate Collision Meshes** – must be enabled for the final mesh to have collision.
 
