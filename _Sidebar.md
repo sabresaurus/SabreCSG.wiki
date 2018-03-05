@@ -2,6 +2,7 @@
 
 **Tutorials**
 * [Getting Started](./Tutorial-1)
+* [Theory Of Level Design](./Tutorial-2)
 
 **Brush Tools**
 * [Resize](./Brush-Tools-Resize)
