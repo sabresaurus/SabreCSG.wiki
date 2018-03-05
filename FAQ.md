@@ -12,7 +12,7 @@ SabreCSG supports exporting to the widely support OBJ format, to export select t
 
 ### Is it possible to procedurally generate offline levels?
 
-Absolutely, SabreCSG follows Unity’s model of scripts and game objects. Every brush is attached to a game object, allowing you to duplicate brushes and modify brush properties programatically at editor time. In fact we have a quick guide to doing just this which you can find [here](http://sabrecsg.com/coding-with-sabrecsg/).
+Absolutely, SabreCSG follows Unity’s model of scripts and game objects. Every brush is attached to a game object, allowing you to duplicate brushes and modify brush properties programatically at editor time. In fact we have a quick guide to doing just this which you can find [here](./Tutorial-3).
 
 ### How does SabreCSG geometry render? Does it support draw call batching?
 
