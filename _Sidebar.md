@@ -1,5 +1,8 @@
 [![SabreCSG Logo](images/sidebar-sabrecsg-logo.png)](https://github.com/sabresaurus/SabreCSG/wiki)
 
+**Tutorials**
+* [Getting Started](./Tutorial-1)
+
 **Brush Tools**
 * [Resize](./Brush-Tools-Resize)
 * [Vertex](./Brush-Tools-Vertex)
