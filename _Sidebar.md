@@ -3,6 +3,7 @@
 **Tutorials**
 * [Getting Started](./Tutorial-1)
 * [Theory Of Level Design](./Tutorial-2)
+* [Coding With SabreCSG](./Tutorial-3)
 
 **Brush Tools**
 * [Resize](./Brush-Tools-Resize)
