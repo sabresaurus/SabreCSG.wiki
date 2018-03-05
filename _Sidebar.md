@@ -5,3 +5,6 @@
 * [Vertex](./Brush-Tools-Vertex)
 * [Face](./Brush-Tools-Face)
 * [Clip](./Brush-Tools-Clip)
+
+**Resources**
+* [Build Settings](./Build-Settings)
