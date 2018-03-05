@@ -1,0 +1,53 @@
+The 2D Shape Editor is a versatile tool to create complex 3D brushes out of 2D shapes.
+
+<p align="center"><img src="images/2d-shape-editor/2d-shape-editor.png" /></p>
+<p align="center"><i>The 2D Shape Editor window</i></p>
+
+# Toolbar Icons
+
+| Icon | Description | Keyboard Shortcut
+| --- | --- | --- |
+| <img src="images/2d-shape-editor/ShapeEditorNew.png" /> | Create a new project. | N |
+| <img src="images/2d-shape-editor/ShapeEditorOpen.png" /> | Open a project from a file. | O |
+| <img src="images/2d-shape-editor/ShapeEditorSave.png" /> | Save the project to a file. | S |
+| <img src="images/2d-shape-editor/ShapeEditorRotate90Left.png" /> | Rotate a selected shape or the entire project around the pivot point left by 90 degrees. | SHIFT + R |
+| <img src="images/2d-shape-editor/ShapeEditorRotate90Right.png" /> | Rotate a selected shape or the entire project around the pivot point right by 90 degrees. | R |
+| <img src="images/2d-shape-editor/ShapeEditorFlipVertically.png" /> | Flip the entire project vertically relative to the pivot point. | V |
+| <img src="images/2d-shape-editor/ShapeEditorFlipHorizontally.png" /> | Flip the entire project horizontally relative to the pivot point. | H |
+| <img src="images/2d-shape-editor/ShapeEditorZoomIn.png" /> | Zooms in the camera. | + |
+| <img src="images/2d-shape-editor/ShapeEditorZoomOut.png" /> | Zooms out the camera. | - |
+| <img src="images/2d-shape-editor/ShapeEditorHome.png" /> | Resets the camera position. | F |
+| <img src="images/2d-shape-editor/ShapeEditorShapeDuplicate.png" /> | Duplicates the currently selected shape. | SHIFT + D |
+| <img src="images/2d-shape-editor/ShapeEditorShapeCreate.png" /> | Adds another shape to the project. | A |
+| <img src="images/2d-shape-editor/ShapeEditorSegmentInsert.png" /> | Splits the selected segments. | I |
+| <img src="images/2d-shape-editor/ShapeEditorDelete.png" /> | Deletes the selected segments or shapes. | DEL |
+| <img src="images/2d-shape-editor/ShapeEditorSegmentLinear.png" /> | Makes selected segments linear. | L |
+| <img src="images/2d-shape-editor/ShapeEditorSegmentBezier.png" /> | Makes selected segments bezier curves. | B |
+| <img src="images/2d-shape-editor/ShapeEditorSegmentBezierDetail.png" /> | Sets the bezier curve detail for selected segments. | D |
+| <img src="images/2d-shape-editor/ShapeEditorCreatePolygon.png" /> | Creates a flat polygon. | 1 or SHIFT + 1 to skip popup |
+| <img src="images/2d-shape-editor/ShapeEditorExtrudeRevolve.png" /> | Revolves the shape around the pivot. | 2 or SHIFT + 2 to skip popup |
+| <img src="images/2d-shape-editor/ShapeEditorExtrudeShape.png" /> | Extrudes the shape. | 3 or SHIFT + 3 to skip popup |
+| <img src="images/2d-shape-editor/ShapeEditorExtrudePoint.png" /> | Extrude shape to a point. | 4 or SHIFT + 4 to skip popup |
+| <img src="images/2d-shape-editor/ShapeEditorExtrudeBevel.png" /> | Extrude shape to a point but capped. | 5 or SHIFT + 5 to skip popup |
+
+# Arch Example
+
+Let's create a simple arch shape using a background image. First select the image using **Tools -> Background -> Load Image**. Then you can select a segment by clicking on the small white node and drag it around. You can split the segment by pressing **I** or clicking the <img src="images/2d-shape-editor/ShapeEditorSegmentInsert.png" /> icon. The segment that will be split is highlighted with a bold grey line.
+
+<p align="center"><img src="images/2d-shape-editor/2d-shape-arch-1.gif" /></p>
+<p align="center"><i>Splitting segments and moving them into the shape of the arch</i></p>
+
+In order to create a 3D brush out of our 2D shape we have to add a ShapeEditorBrush.
+
+<p align="center"><img src="images/2d-shape-editor/2d-shape-arch-2.gif" /></p>
+<p align="center"><i>Selecting a shape editor brush enables the extrude buttons</i></p>
+
+We can now press the Extrude Shape icon <img src="images/2d-shape-editor/ShapeEditorExtrudeShape.png" /> or press **3**.
+
+<p align="center"><img src="images/2d-shape-editor/2d-shape-arch-3.png" /></p>
+<p align="center"><i>The extrude shape popup window</i></p>
+
+Once you press extrude the selected shape editor brush will transform into the shape you just created. You can subtract the brush from a cube and get this result:
+
+<p align="center"><img src="images/2d-shape-editor/2d-shape-arch-4.png" /></p>
+<p align="center"><i>The extruded arch brush subtracted from a cube</i></p>
