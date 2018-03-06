@@ -68,8 +68,9 @@ The available extrude modes are:<br />
 
 # Create Polygon
 
-| <img src="images/2d-shape-editor/tutorial-1-2.png" /> | <img src="images/2d-shape-editor/tutorial-1-8.png" /><br /><br />Scale: Allows you to scale the project. Where 0.5 is half the size and 2.0 is double the size. |
+| <img src="images/2d-shape-editor/tutorial-1-2.png" /> | <img src="images/2d-shape-editor/tutorial-1-8.png" /> |
 | --- | --- |
+| Creates a flat one sided polygon. As SabreCSG can't add or subtract this shape (it has no mass) NoCSG will be forced on the brush. | **Scale:** Allows you to scale the project. Where 0.5 is half the size and 2.0 is double the size. |
 
 # Revolve Shape
 
