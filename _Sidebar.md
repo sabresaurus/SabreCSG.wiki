@@ -12,6 +12,9 @@
 * [Face](./Brush-Tools-Face)
 * [Clip](./Brush-Tools-Clip)
 
+**Compound Brushes**
+* [2D Shape Editor](./2D-Shape-Editor)
+
 **Resources**
 * [Build Settings](./Build-Settings)
 * [Brush Properties](./Brush-Properties)
