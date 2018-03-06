@@ -84,6 +84,13 @@ In order to create a 3D brush out of a 2D shape we have to add a ShapeEditorBrus
 | --- | --- |
 | Extrudes the shape towards the pivot point in the shape of a cone. But it's then clipped at a certain distance causing a trapezoid. | **Depth:** How far the shape will be extruded.<br />**Clip Depth:** Distance of the clip.<br />**Scale:** Allows you to scale the project. Where 0.5 is half the size and 2.0 is double the size. |
 
+# Embedded Projects
+
+Did you forget to save your project? Luckily every time you extrude your project a copy of it gets embedded inside of the shape editor brush. You can select your brush and click the **Load Project** button to restore it anytime.
+
+<p align="center"><img src="images/2d-shape-editor/tutorial-1-14.png" /></p>
+<p align="center"><i>The shape editor brush controls.</i></p>
+
 # Arch Example
 
 Let's create a simple arch shape using a background image. First select the image using **Tools -> Background -> Load Image**. Then you can select a segment by clicking on the small white node and drag it around. You can split the segment by pressing **I** or clicking the <img src="images/2d-shape-editor/ShapeEditorSegmentInsert.png" /> icon. The segment that will be split is highlighted with a bold grey line.
