@@ -43,7 +43,7 @@ If you wish to contribute a SabreCSG 2D Shape Editor tutorial please do so and [
 | <img src="images/2d-shape-editor/ShapeEditorSegmentBezierDetail.png" /> | Sets the bezier curve detail for selected segments. | D |
 | <img src="images/2d-shape-editor/ShapeEditorCreatePolygon.png" /> | [Creates a flat polygon (NoCSG only)](#create-polygon). | 1 or SHIFT + 1 |
 | <img src="images/2d-shape-editor/ShapeEditorExtrudeRevolve.png" /> | [Revolve the shape around the pivot](#revolve-shape). | 2 or SHIFT + 2 |
-| <img src="images/2d-shape-editor/ShapeEditorExtrudeShape.png" /> | [Extrude the shape](#extrude-shape). | 3 or SHIFT + 3 to skip popup |
+| <img src="images/2d-shape-editor/ShapeEditorExtrudeShape.png" /> | [Extrude the shape](#extrude-shape). | 3 or SHIFT + 3 |
 | <img src="images/2d-shape-editor/ShapeEditorExtrudePoint.png" /> | [Extrude the shape to a point](#extrude-to-point). | 4 or SHIFT + 4 |
 | <img src="images/2d-shape-editor/ShapeEditorExtrudeBevel.png" /> | [Extrude the shape to a point but capped to cause a trapezoid](#extrude-bevelled). | 5 or SHIFT + 5 |
 
