@@ -10,16 +10,12 @@ With the help of this tool, you can easily create a design cross-section in a tw
 # UnrealEd Tutorials
 
 As this tool was inspired by Unreal Editor any old tutorials you find on the web will likely work for the SabreCSG 2D Shape Editor.
+If you wish to contribute a SabreCSG 2D Shape Editor tutorial please do so and [open a new issue](https://github.com/sabresaurus/SabreCSG/issues/new) with a link to the video!
 
-**_Machismo 2D Shape Editor Tutorial_ - [Visit](http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/sabresaurus/SabreCSG/websites/unrealism/Unreal%20Editor%20Maximum%20%5Bunrealism.com_unrealedmax%5D%20-%202D%20EDITOR%20SHAPES.html)**
-
-**_Smeer Kat - Unreal Editor 2 Tutorial - 2D Shape Editor - YouTube_ - [Visit](https://www.youtube.com/watch?v=0s9TTUZ48pQ)**
-
-**_Smeer Kat - Unreal Editor 2 Tutorial - Advanced Doors - YouTube_ - [Visit](https://www.youtube.com/watch?v=zXRbp8N803A)**
-
-**_Der 2D Shape Editor_ - [Visit](http://www.unrealed.info/index.php?view=der-2d-shape-editor)** (German)
-
-**Wiki author note:** If you wish to contribute a SabreCSG 2D Shape Editor tutorial please do so and [open a new issue](https://github.com/sabresaurus/SabreCSG/issues/new) with a link to the video!
+**_Machismo - 2D Shape Editor Tutorial_ - [Visit](http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/sabresaurus/SabreCSG/websites/unrealism/Unreal%20Editor%20Maximum%20%5Bunrealism.com_unrealedmax%5D%20-%202D%20EDITOR%20SHAPES.html)**<br />
+**_Smeer Kat - Unreal Editor 2 Tutorial - 2D Shape Editor - YouTube_ - [Visit](https://www.youtube.com/watch?v=0s9TTUZ48pQ)**<br />
+**_Smeer Kat - Unreal Editor 2 Tutorial - Advanced Doors - YouTube_ - [Visit](https://www.youtube.com/watch?v=zXRbp8N803A)**<br />
+**_UnrealEd.Info - Der 2D Shape Editor_ - [Visit](http://www.unrealed.info/index.php?view=der-2d-shape-editor)** (German)<br />
 
 # Toolbar Icons
 
@@ -57,7 +53,8 @@ In order to create a 3D brush out of a 2D shape we have to add a ShapeEditorBrus
 
 # Extrude Overview
 
-The available extrude modes are: <img src="images/2d-shape-editor/ShapeEditorCreatePolygon.png" /> **Create Polygon**, <img src="images/2d-shape-editor/ShapeEditorExtrudeRevolve.png" /> **Revolve Shape**, <img src="images/2d-shape-editor/ShapeEditorExtrudeShape.png" /> **Extrude Shape**, <img src="images/2d-shape-editor/ShapeEditorExtrudePoint.png" /> **Extrude To Point** and <img src="images/2d-shape-editor/ShapeEditorExtrudeBevel.png" /> **Extrude Bevelled**.
+The available extrude modes are:<br />
+<img src="images/2d-shape-editor/ShapeEditorCreatePolygon.png" /> **Create Polygon**, <img src="images/2d-shape-editor/ShapeEditorExtrudeRevolve.png" /> **Revolve Shape**, <img src="images/2d-shape-editor/ShapeEditorExtrudeShape.png" /> **Extrude Shape**, <img src="images/2d-shape-editor/ShapeEditorExtrudePoint.png" /> **Extrude To Point** and <img src="images/2d-shape-editor/ShapeEditorExtrudeBevel.png" /> **Extrude Bevelled**.
 
 <p align="center"><img src="images/2d-shape-editor/tutorial-1-1.png" /></p>
 <p align="center"><i>A simple shape</i></p>
