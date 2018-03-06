@@ -49,16 +49,16 @@ If you wish to contribute a SabreCSG 2D Shape Editor tutorial please do so and [
 
 # Creating Brushes
 
-In order to create a 3D brush out of a 2D shape we have to add a ShapeEditorBrush to the scene. Once a shape editor brush is selected in the scene it will enable the extrude buttons in the 2D Shape Editor.
+In order to create a 3D brush out of a 2D shape we have to add a ShapeEditorBrush to the scene. Once a ShapeEditorBrush is selected in the scene it will enable the extrude buttons in the 2D Shape Editor.
 
 <p align="center"><img src="images/2d-shape-editor/2d-shape-arch-2.gif" /></p>
-<p align="center"><i>Selecting a shape editor brush enables the extrude buttons</i></p>
+<p align="center"><i>Selecting a ShapeEditorBrush enables the extrude buttons</i></p>
 
 # Create Polygon
 
 | <img src="images/2d-shape-editor/tutorial-1-2.png" /> | <img src="images/2d-shape-editor/tutorial-1-8.png" /> |
 | --- | --- |
-| Creates a flat one sided polygon. As SabreCSG can't add or subtract this shape (it has no mass) NoCSG will be forced on the brush. | **Scale:** Allows you to scale the project. Where 0.5 is half the size and 2.0 is double the size. |
+| Creates a flat one sided polygon. As SabreCSG can't add or subtract this shape (it has no mass) NoCSG will be forced on the ShapeEditorBrush. | **Scale:** Allows you to scale the project. Where 0.5 is half the size and 2.0 is double the size. |
 
 # Revolve Shape
 
@@ -86,10 +86,10 @@ In order to create a 3D brush out of a 2D shape we have to add a ShapeEditorBrus
 
 # Embedded Projects
 
-Did you forget to save your project? Luckily every time you extrude your project a copy of it gets embedded inside of the shape editor brush. You can select your brush and click the **Load Project** button to restore it anytime.
+Did you forget to save your project? Luckily every time you extrude your project a copy of it gets embedded inside of the ShapeEditorBrush. You can select your ShapeEditorBrush and click the **Load Project** button to restore it anytime.
 
 <p align="center"><img src="images/2d-shape-editor/tutorial-1-14.png" /></p>
-<p align="center"><i>The shape editor brush controls.</i></p>
+<p align="center"><i>The ShapeEditorBrush controls.</i></p>
 
 # Arch Example
 
@@ -103,10 +103,10 @@ We can now press the Extrude Shape icon <img src="images/2d-shape-editor/ShapeEd
 <p align="center"><img src="images/2d-shape-editor/2d-shape-arch-3.png" /></p>
 <p align="center"><i>The extrude shape popup window</i></p>
 
-Once you press extrude the selected shape editor brush will transform into the shape you just created. You can subtract the brush from a cube and get this result:
+Once you press extrude the selected ShapeEditorBrush will transform into the shape you just created. You can subtract the ShapeEditorBrush from a cube and get this result:
 
 <p align="center"><img src="images/2d-shape-editor/2d-shape-arch-4.png" /></p>
-<p align="center"><i>The extruded arch brush subtracted from a cube</i></p>
+<p align="center"><i>The extruded arch ShapeEditorBrush subtracted from a cube</i></p>
 
 # Bezier Curves
 
