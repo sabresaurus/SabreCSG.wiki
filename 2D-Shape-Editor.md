@@ -68,7 +68,7 @@ The available extrude modes are:<br />
 
 # Create Polygon
 
-| <img src="images/2d-shape-editor/tutorial-1-2.png" /> | <img src="images/2d-shape-editor/tutorial-1-1.png" /><br /><br /><img src="images/2d-shape-editor/tutorial-1-8.png" /> |
+| <img src="images/2d-shape-editor/tutorial-1-2.png" /> | <img src="images/2d-shape-editor/tutorial-1-8.png" /><br /><br />Scale: Allows you to scale the project. Where 0.5 is half the size and 2.0 is double the size. |
 | --- | --- |
 
 # Revolve Shape
