@@ -80,9 +80,21 @@ The available extrude modes are:<br />
 
 # Extrude Shape
 
+| <img src="images/2d-shape-editor/tutorial-1-4.png" /> | <img src="images/2d-shape-editor/tutorial-1-10.png" /> |
+| --- | --- |
+| Extrudes the shape into a 3D brush. This is the most commonly used mode. | **Depth:** How far the shape will be extruded.<br />**Scale:** Allows you to scale the project. Where 0.5 is half the size and 2.0 is double the size. |
+
 # Extrude To Point
 
+| <img src="images/2d-shape-editor/tutorial-1-5.png" /> | <img src="images/2d-shape-editor/tutorial-1-11.png" /> |
+| --- | --- |
+| Extrudes the shape towards the pivot point in the shape of a cone. | **Depth:** How far the shape will be extruded.<br />**Scale:** Allows you to scale the project. Where 0.5 is half the size and 2.0 is double the size. |
+
 # Extrude Bevelled
+
+| <img src="images/2d-shape-editor/tutorial-1-6.png" /> | <img src="images/2d-shape-editor/tutorial-1-12.png" /> |
+| --- | --- |
+| Extrudes the shape towards the pivot point in the shape of a cone. But it's then clipped at a certain distance causing a trapezoid. | **Depth:** How far the shape will be extruded.<br />**Clip Depth:** Distance of the clip.<br />**Scale:** Allows you to scale the project. Where 0.5 is half the size and 2.0 is double the size. |
 
 # Arch Example
 
