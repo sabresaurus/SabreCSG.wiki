@@ -57,7 +57,7 @@ In order to create a 3D brush out of a 2D shape we have to add a ShapeEditorBrus
 
 # Extrude Overview
 
-The available extrude modes are: **Create Polygon**, **Revolve Shape**, **Extrude Shape**, **Extrude To Point** and **Extrude Bevelled**.
+The available extrude modes are: <img src="images/2d-shape-editor/ShapeEditorCreatePolygon.png" /> **Create Polygon**, <img src="images/2d-shape-editor/ShapeEditorExtrudeRevolve.png" /> **Revolve Shape**, <img src="images/2d-shape-editor/ShapeEditorExtrudeShape.png" /> **Extrude Shape**, <img src="images/2d-shape-editor/ShapeEditorExtrudePoint.png" /> **Extrude To Point** and <img src="images/2d-shape-editor/ShapeEditorExtrudeBevel.png" /> **Extrude Bevelled**.
 
 <p align="center"><img src="images/2d-shape-editor/tutorial-1-1.png" /></p>
 <p align="center"><i>A simple shape</i></p>
