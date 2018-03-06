@@ -107,3 +107,10 @@ Once you press extrude the selected shape editor brush will transform into the s
 
 <p align="center"><img src="images/2d-shape-editor/2d-shape-arch-4.png" /></p>
 <p align="center"><i>The extruded arch brush subtracted from a cube</i></p>
+
+# Bezier Curves
+
+An easier method to create rounded brushes is by using bezier segments as illustrated in the animation below. You can change the detail level to determine the smoothness of the curve. Please keep in mind that having a lot of polygons may slow down CSG operations significantly.
+
+<p align="center"><img src="images/2d-shape-editor/tutorial-1-15.gif" /></p>
+<p align="center"><i>Creating an arch using a bezier segment</i></p>
