@@ -1,5 +1,9 @@
 The 2D Shape Editor is a versatile tool to create complex 3D brushes out of 2D shapes.
 
+Perhaps you have often wondered how to make a special design, for example, building a curved pipe, an underground channel, a baroque archway etc. There are other ways, but this is the most elegant solution: Use the 2D Shape Editor.
+
+With the help of this tool, you can easily create a design cross-section in a two-dimensional view and then expand it to a 3D brush.
+
 <p align="center"><img src="images/2d-shape-editor/2d-shape-editor.png" /></p>
 <p align="center"><i>The 2D Shape Editor window</i></p>
 
