@@ -48,17 +48,33 @@ As this tool was inspired by Unreal Editor any old tutorials you find on the web
 | <img src="images/2d-shape-editor/ShapeEditorExtrudePoint.png" /> | Extrude the shape to a point. | 4 or SHIFT + 4 to skip popup |
 | <img src="images/2d-shape-editor/ShapeEditorExtrudeBevel.png" /> | Extrude the shape to a point but capped to cause a trapezoid. | 5 or SHIFT + 5 to skip popup |
 
+# Creating Brushes
+
+In order to create a 3D brush out of a 2D shape we have to add a ShapeEditorBrush to the scene. Once a shape editor brush is selected in the scene it will enable the extrude buttons in the 2D Shape Editor.
+
+<p align="center"><img src="images/2d-shape-editor/2d-shape-arch-2.gif" /></p>
+<p align="center"><i>Selecting a shape editor brush enables the extrude buttons</i></p>
+
+# Extrude Overview
+
+The available extrude modes are: **Create Polygon**, **Revolve Shape**, **Extrude Shape**, **Extrude To Point** and **Extrude Bevelled**.
+
+<p align="center"><img src="images/2d-shape-editor/tutorial-1-1.png" /></p>
+<p align="center"><i>A simple shape</i></p>
+
+<p align="center"><img src="images/2d-shape-editor/tutorial-1-7.gif" /></p>
+<p align="center"><i>Overview of all extrude modes</i></p>
+
+# Create Polygon
+
+
+
 # Arch Example
 
 Let's create a simple arch shape using a background image. First select the image using **Tools -> Background -> Load Image**. Then you can select a segment by clicking on the small white node and drag it around. You can split the segment by pressing **I** or clicking the <img src="images/2d-shape-editor/ShapeEditorSegmentInsert.png" /> icon. The segment that will be split is highlighted with a bold grey line.
 
 <p align="center"><img src="images/2d-shape-editor/2d-shape-arch-1.gif" /></p>
 <p align="center"><i>Splitting segments and moving them into the shape of the arch</i></p>
-
-In order to create a 3D brush out of our 2D shape we have to add a ShapeEditorBrush.
-
-<p align="center"><img src="images/2d-shape-editor/2d-shape-arch-2.gif" /></p>
-<p align="center"><i>Selecting a shape editor brush enables the extrude buttons</i></p>
 
 We can now press the Extrude Shape icon <img src="images/2d-shape-editor/ShapeEditorExtrudeShape.png" /> or press **3**.
 
