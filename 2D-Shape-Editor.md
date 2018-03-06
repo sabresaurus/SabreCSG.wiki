@@ -19,6 +19,8 @@ As this tool was inspired by Unreal Editor any old tutorials you find on the web
 
 **_Der 2D Shape Editor_ - [Visit](http://www.unrealed.info/index.php?view=der-2d-shape-editor)** (German)
 
+**Wiki author note:** If you wish to contribute a SabreCSG 2D Shape Editor tutorial please do so and [open a new issue](https://github.com/sabresaurus/SabreCSG/issues/new) with a link to the video!
+
 # Toolbar Icons
 
 | Icon | Description | Keyboard Shortcut
