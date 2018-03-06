@@ -74,6 +74,10 @@ The available extrude modes are:<br />
 
 # Revolve Shape
 
+| <img src="images/2d-shape-editor/tutorial-1-3.png" /> | <img src="images/2d-shape-editor/tutorial-1-9.png" /> |
+| --- | --- |
+| Revolves the shape around the pivot. Used to generate a bent pipe or to produce a curved object. Great for building curved hallways. | **Per 360:** How many steps it takes to build a full 360° curve (detail).<br />**Steps:** The amount of steps used. Half the steps of _Per 360_ yields a 180° curve.<br />**Scale:** Allows you to scale the project. Where 0.5 is half the size and 2.0 is double the size. |
+
 # Extrude Shape
 
 # Extrude To Point
