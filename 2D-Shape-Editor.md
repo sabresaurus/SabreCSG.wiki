@@ -7,8 +7,8 @@ With the help of this tool, you can easily create a design cross-section in a tw
 <p align="center"><img src="images/2d-shape-editor/2d-shape-editor.png" /></p>
 <p align="center"><i>The 2D Shape Editor window</i></p>
 
-<p align="center"><img src="images/2d-shape-editor/tutorial-1-7.gif" /></p>
-<p align="center"><i>Basic examples of the different extrude modes</i></p>
+<p align="center"><img src="images/2d-shape-editor/tutorial-1-13.gif" /></p>
+<p align="center"><i>Showreel of brushes created with the 2D Shape Editor</i></p>
 
 # UnrealEd Tutorials
 
