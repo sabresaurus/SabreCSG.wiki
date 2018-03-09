@@ -6,6 +6,10 @@ One of the many benefits of CSG is because it’s all built from volumes it’s 
 
 There’s a [great video](https://www.youtube.com/watch?v=6ubu76gEvM8) by Joe Wintergreen from Impromptu Games where he talks about the differences of CSG and mesh based approaches to level design.
 
+### What Unity versions are supported?
+
+Unity 5.0.0, Unity 2017 or higher. It could be that we accidentally use a feature or two not available in older Unity versions even though we actively try to keep it compatible. If this is the case please [open a new issue](https://github.com/sabresaurus/SabreCSG/issues/new) and let us know what's wrong. As the project is actively maintained the latest Unity versions should always work or at least be fixed quickly.
+
 ### Can geometry built in SabreCSG be exported?
 
 SabreCSG supports exporting to the widely support OBJ format, to export select the CSG Model and click the Export OBJ button on the Inspector. This is a great way to prototype level geometry that can be used with external tools, if you need to tie in modelled assets or sculpted geometry too.
