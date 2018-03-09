@@ -114,3 +114,10 @@ An easier method to create rounded brushes is by using bezier segments as illust
 
 <p align="center"><img src="images/2d-shape-editor/tutorial-1-15.gif" /></p>
 <p align="center"><i>Creating an arch using a bezier segment</i></p>
+
+# Pipes Example
+
+Using a very simple round shape and the "Extrude Shape" and "Revolve Shape" extrusion modes you can easily create complex pipes! Try replicating the results in the image below and you will see just how easy it is!
+
+<p align="center"><img src="images/2d-shape-editor/2d-shape-pipes.png" /></p>
+<p align="center"><i>Creating pipes using simple revolved shapes</i></p>
