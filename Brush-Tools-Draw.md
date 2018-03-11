@@ -23,6 +23,6 @@ Instead of holding the **left mouse button**, simply click once and move your mo
 
 # Video Example
 
-Check out this great video that is making great use of the draw tool.
+Check out this video that is making great use of the draw tool.
 
 <p align="center"><a href="https://www.youtube.com/watch?v=gOeuMaeIhBY&t=10" title="SabreCSG Auto Rebuild In Action"><img src="http://img.youtube.com/vi/gOeuMaeIhBY/0.jpg" /></a></p>
