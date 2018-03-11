@@ -21,6 +21,11 @@ Instead of holding the **left mouse button**, simply click once and move your mo
 <p align="center"><img src="images/brush-tools-draw-2.gif" /></p>
 <p align="center"><i>Drawing some polygons by clicking to add points.</i></p>
 
+**Warning:** Any shape you design must be convex! A polygon that has all interior angles less than 180°. All the vertices point 'outwards', away from the center. If you need to build more complicated shapes please have a look at the [2D Shape Editor](./2D-Shape-Editor).
+
+<p align="center"><img src="images/brush-tools-draw-4.png" /></p>
+<p align="center"><i>Example of concave and convex shapes (<a href="https://www.mathopenref.com/polygonconvex.html">image thanks to mathopenref.com</a>).</i></p>
+
 # Video Example
 
 Check out this video that is making great use of the draw tool.
