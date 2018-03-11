@@ -9,7 +9,7 @@ By holding the **left mouse button** down and dragging over a surface you can ea
 
 # Subtracting Brushes
 
-Before you click to confirm the outline and build the brush, simply keep holding the **SHIFT** key to create a subtractive brush.
+Before you click to confirm the outline and build the brush, simply hold the **SHIFT** key to create a subtractive brush.
 
 If you hold **SHIFT** before starting the draw (and don't let go of it), it will create a subtraction through the brush you're drawing on to the other side (not requiring you to specify depth). This is particularly designed as a simple way of cutting a doorway through a wall or a hole in a ceiling/floor.﻿
 
