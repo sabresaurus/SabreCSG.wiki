@@ -11,6 +11,7 @@
 * [Vertex](./Brush-Tools-Vertex)
 * [Face](./Brush-Tools-Face)
 * [Clip](./Brush-Tools-Clip)
+* [Draw](./Brush-Tools-Draw)
 
 **Compound Brushes**
 * [2D Shape Editor](./2D-Shape-Editor)
