@@ -44,4 +44,4 @@ It is also sometimes best to draw the clip plane from an isometric, axis aligned
 You can select the individual points by clicking on them once with the mouse. This is useful for clipping corners.
 
 <p align="center"><img src="images/brush-tools-clip-7.png" /></p>
-<p align="center"><i>Clipping corners by move the blue point</i></p>
+<p align="center"><i>Clipping corners by moving the blue point</i></p>
