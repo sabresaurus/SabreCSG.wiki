@@ -38,3 +38,10 @@ Since clipping a brush usually requires adjusting the camera position and drawin
 <p align="center"><i>Drawing the clip plane from a 2D perspective</i></p>
 
 It is also sometimes best to draw the clip plane from an isometric, axis aligned camera, where it is easier to see the grid and judge exactly where where the clip will occur. Switching between camera modes and perspectives can take time, however, so it may help to have a second Scene view open as a dedicated 2D view of your level.
+
+# Precision Clipping
+
+You can select the individual points by clicking on them once with the mouse. This is useful for clipping corners.
+
+<p align="center"><img src="images/brush-tools-clip-7.png" /></p>
+<p align="center"><i>Clipping corners by move the blue point</i></p>
