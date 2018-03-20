@@ -12,7 +12,7 @@ With the help of this tool, you can easily create a design cross-section in a tw
 
 # SabreCSG Tutorials
 
-If you wish to contribute a SabreCSG 2D Shape Editor tutorial please do so and [open a new issue](https://github.com/sabresaurus/SabreCSG/issues/new) with a link to the video!
+If you wish to contribute a SabreCSG 2D Shape Editor tutorial please do so and [open a new issue](https://github.com/sabresaurus/SabreCSG/issues/new) with a link to the video or website!
 
 **_John McGarey - SabreCSG - Intro and 2D Shape Editor Feature Set - YouTube_ - [Visit](https://www.youtube.com/watch?v=4gyiELf4-N4)**<br />
 
