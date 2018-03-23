@@ -81,7 +81,7 @@ There is also an option to scale the UVs to fit the selected face. This is parti
 
 # Follow Face
 
-When geometry is curved the Auto Fit option won't generate satisfying results. First select a face. Hold Control and Shift then click on the neighbor faces to align them perfectly.
+When geometry is curved the Auto UV option won't generate satisfying results. First select a face. Hold Control and Shift then click on the neighbor faces to align them perfectly.
 
 <p align="center"><img src="images/brush-tools-face-10.gif" /></p>
 <p align="center"><i>Follow Face</i></p>
