@@ -79,6 +79,13 @@ There is also an option to scale the UVs to fit the selected face. This is parti
 <p align="center"><img src="images/brush-tools-face-8.gif" /></p>
 <p align="center"><i>Auto Fit</i></p>
 
+# Follow Face
+
+When geometry is curved the Auto Fit option won't generate satisfying results. First select a face. Hold Control and Shift then click on the neighbor faces to align them perfectly.
+
+<p align="center"><img src="images/brush-tools-face-10.gif" /></p>
+<p align="center"><i>Follow Face</i></p>
+
 # Extrude Brush
 
 Sometimes it’s also useful to be able to rapidly create a brush from an existing face. By selecting a face or faces and clicking the Extrude Brush button, SabreCSG will generate new brushes that are extruded 1 unit from the face.
