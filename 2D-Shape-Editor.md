@@ -42,6 +42,7 @@ As this tool was inspired by Unreal Editor any old tutorials you find on the web
 | <img src="images/2d-shape-editor/ShapeEditorShapeDuplicate.png" /> | Duplicates the currently selected shape. | SHIFT + D |
 | <img src="images/2d-shape-editor/ShapeEditorShapeCreate.png" /> | Adds another shape to the project. | A |
 | <img src="images/2d-shape-editor/ShapeEditorSegmentInsert.png" /> | Splits the selected segments. | I |
+| <img src="images/2d-shape-editor/ShapeEditorSegmentExtrude.png" /> | Extrudes the selected segments. | E |
 | <img src="images/2d-shape-editor/ShapeEditorDelete.png" /> | Deletes the selected segments or shapes. | DEL |
 | <img src="images/2d-shape-editor/ShapeEditorSegmentLinear.png" /> | Makes selected segments linear. | L |
 | <img src="images/2d-shape-editor/ShapeEditorSegmentBezier.png" /> | Makes selected segments bezier curves. | B |
