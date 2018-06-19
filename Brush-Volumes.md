@@ -12,10 +12,44 @@ Select a primitive brush like a "Cube Brush (2 x 2 x 2)" and in the mode of "Add
 
 You can change the brush mode back to "Add" or "Subtract", you can clip volumes in half, it all works like you'd expect.
 
-# How it works
+# Technical Overview
 
 Primitive brushes must be convex. Unity's mesh collider with "Is Trigger" enabled requires meshes to be convex. This shared rule makes brushes a perfect candidate to define areas of space. The brush volumes generate a game object with a mesh collider trigger using the brush as the mesh.
 
-Each volume type comes in two parts, an editor script that contains a custom inspector and code to add required components to the built volume game objects (e.g. "TriggerVolume", inherits from "Volume").
+Each volume type comes in two parts. The first part is an editor script that contains a custom inspector and code to add components to the built volume game objects (e.g. `Sabresaurus.SabreCSG.Volumes.TriggerVolume`, inherits from `Sabresaurus.SabreCSG.Volume`).
 
-The second part is the component itself that will be active during play (e.g. "TriggerVolumeComponent" or something else from your project) which is an ordinary MonoBehaviour that receives OnTriggerEnter events by Unity because there is a mesh collider trigger.
+The second part is the component itself that will be active during play (e.g. `Sabresaurus.SabreCSG.Volumes.TriggerVolumeComponent`) which is an ordinary `MonoBehaviour` that receives `OnTriggerEnter` events by Unity because there is a mesh collider trigger.
+
+# Physics Volume
+
+The physics volume is able to manipulate rigid bodies that enter it.
+
+<p align="center"><img src="images/brush-volumes/brush-volumes-physics-1.png" /></p>
+<p align="center"><i>The physics volume inspector</i></p>
+
+Overview of the force modes:
+
+|Force Mode|Description|
+|---|---|
+|None|Doesn't do anything, the option is disabled.|
+|Force|Adds a continuous force to the rigid body, using its mass.|
+|Impulse|Adds an instantaneous force impulse to the rigid body, using its mass.|
+|VelocityChange|Adds an instantaneous velocity change to the rigid body, ignoring its mass.|
+|Acceleration|Adds a continuous acceleration to the rigid body, ignoring its mass.|
+
+Overview of the force spaces:
+
+|Force Space|Description|
+|---|---|
+|Relative|Rotates physical forces relative to the volume brush.|
+|World|The physical forces are applied in world space.|
+
+Overview of the gravity modes:
+
+|Gravity Mode|Description|
+|---|---|
+|None|Doesn't do anything, the option is disabled.|
+|Enable|Enables gravity on the rigid body.|
+|Disable|Disables gravity on the rigid body.|
+|ZeroGravity|Disables gravity on the rigid body while inside the volume, enables it on exit.|
+|ZeroGravityRestore|Disables gravity on the rigid body while inside the volume, restores the original gravity settings on exit.|
