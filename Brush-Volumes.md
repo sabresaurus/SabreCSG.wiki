@@ -12,6 +12,12 @@ Select a primitive brush like a "Cube Brush (2 x 2 x 2)" and in the mode of "Add
 
 You can change the brush mode back to "Add" or "Subtract", you can clip volumes in half, it all works like you'd expect.
 
+# Volume Types
+
+SabreCSG comes shipped with a couple generic use-case volume types. You can find more specialized volumes here:
+
+**_Kerfuffles - SabreCSG - Volume Addons - GitHub_ - [Visit](https://github.com/Kerfuffles/SabreCSG-Volume-Addons)**<br />
+
 # Physics Volume
 
 The physics volume is able to manipulate rigid bodies that enter it. You could use it to build wind tunnels or zero gravity areas without writing a single line of code.
