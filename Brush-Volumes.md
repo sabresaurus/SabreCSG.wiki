@@ -78,8 +78,6 @@ For example, this trigger will have the "Main Camera", "Look At" the "Cube" whil
 <p align="center"><img src="images/brush-volumes/brush-volumes-trigger-2.png" /></p>
 <p align="center"><i>An event that has the camera looking at a cube</i></p>
 
-<br/>
-
 <a href="https://twitter.com/Henry00IS/status/1008840117539262464"><p align="center"><img src="images/brush-volumes/brush-volumes-trigger-3.png" /></p></a>
 <p align="center"><i>A cinematic experience using triggers to switch cameras</i></p>
 
