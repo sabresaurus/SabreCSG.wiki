@@ -1,1 +1,1 @@
-This is a page about volumes.
+Brushes can be turned into Volumes. A volume could be a trigger, an area with a strong wind, a body of water, a loading zone or anything else you want.
