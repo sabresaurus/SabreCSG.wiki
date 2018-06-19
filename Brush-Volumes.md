@@ -1,7 +1,7 @@
 Brushes can be turned into Volumes. A volume could be a trigger, an area with a strong wind, a body of water, a loading zone or anything else you want.
 
 <p align="center"><img src="images/brush-volumes/brush-volumes-intro-1.gif" /></p>
-<p align="center"><i>Two PhysicsVolumes pushing a cube around</i></p>
+<p align="center"><i>Two physics volumes pushing a cube around</i></p>
 
 # Creating Volumes
 
