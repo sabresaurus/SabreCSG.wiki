@@ -24,6 +24,11 @@ The second part is the component itself that will be active during play (e.g. `S
 
 The physics volume is able to manipulate rigid bodies that enter it.
 
+<p align="center"><img src="images/brush-volumes/brush-volumes-intro-1.gif" /></p>
+<p align="center"><i>Two physics volumes pushing a cube around</i></p>
+
+### Physics Volume Inspector
+
 <p align="center"><img src="images/brush-volumes/brush-volumes-physics-1.png" /></p>
 <p align="center"><i>The physics volume inspector</i></p>
 
