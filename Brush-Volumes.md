@@ -27,7 +27,16 @@ The physics volume is able to manipulate rigid bodies that enter it.
 <p align="center"><img src="images/brush-volumes/brush-volumes-physics-1.png" /></p>
 <p align="center"><i>The physics volume inspector</i></p>
 
-Overview of the force modes:
+### Force Types
+
+|Force Type|Description|Method|
+|---|---|---|
+|Force|Adds a force to the rigid body.|[Rigidbody.AddForce](https://docs.unity3d.com/ScriptReference/Rigidbody.AddForce.html)|
+|Relative Force|Adds a force to the rigid body relative to its coordinate system.|[Rigidbody.AddRelativeForce](https://docs.unity3d.com/ScriptReference/Rigidbody.AddRelativeForce.html)|
+|Torque|Adds a torque to the rigid body.|[Rigidbody.AddTorque](https://docs.unity3d.com/ScriptReference/Rigidbody.AddTorque.html)|
+|Relative Torque|Adds a torque to the rigid body relative to its coordinate system.|[Rigidbody.AddRelativeTorque](https://docs.unity3d.com/ScriptReference/Rigidbody.AddRelativeTorque.html)|
+
+### Force Mode
 
 |Force Mode|Description|
 |---|---|
@@ -37,14 +46,14 @@ Overview of the force modes:
 |VelocityChange|Adds an instantaneous velocity change to the rigid body, ignoring its mass.|
 |Acceleration|Adds a continuous acceleration to the rigid body, ignoring its mass.|
 
-Overview of the force spaces:
+### Force Space
 
 |Force Space|Description|
 |---|---|
-|Relative|Rotates physical forces relative to the volume brush.|
+|Relative|Rotates physical forces relative to the volume brush's rotation.|
 |World|The physical forces are applied in world space.|
 
-Overview of the gravity modes:
+### Gravity Mode
 
 |Gravity Mode|Description|
 |---|---|
