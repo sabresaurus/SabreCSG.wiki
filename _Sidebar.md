@@ -14,8 +14,8 @@
 * [Draw](./Brush-Tools-Draw)
 
 **Primitive Brushes**
-* [Volumes](./Brush-Volumes)
 * [Properties](./Brush-Properties)
+* [Volumes](./Brush-Volumes)
 
 **Compound Brushes**
 * [2D Shape Editor](./2D-Shape-Editor)
