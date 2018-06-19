@@ -78,6 +78,11 @@ For example, this trigger will have the "Main Camera", "Look At" the "Cube" whil
 <p align="center"><img src="images/brush-volumes/brush-volumes-trigger-2.png" /></p>
 <p align="center"><i>An event that has the camera looking at a cube</i></p>
 
+<br/>
+
+<a href="https://twitter.com/Henry00IS/status/1008840117539262464"><p align="center"><img src="images/brush-volumes/brush-volumes-trigger-3.png" /></p></a>
+<p align="center"><i>A cinematic experience using triggers to switch cameras</i></p>
+
 # Technical Overview
 
 Primitive brushes must be convex. Unity's mesh collider with "Is Trigger" enabled requires meshes to be convex. This shared rule makes brushes a perfect candidate to define areas of space. The brush volumes generate a game object with a mesh collider trigger using the brush as the mesh.
