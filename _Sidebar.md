@@ -13,6 +13,9 @@
 * [Clip](./Brush-Tools-Clip)
 * [Draw](./Brush-Tools-Draw)
 
+**Primitive Brushes**
+* [Volumes](./Brush-Volumes)
+
 **Compound Brushes**
 * [2D Shape Editor](./2D-Shape-Editor)
 
