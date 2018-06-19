@@ -18,7 +18,7 @@ SabreCSG comes shipped with a couple generic use-case volume types. You can find
 
 **_Kerfuffles - SabreCSG - Volume Addons - GitHub_ - [Visit](https://github.com/Kerfuffles/SabreCSG-Volume-Addons)**<br />
 
-# Physics Volume
+## Physics Volume
 
 The physics volume is able to manipulate rigid bodies that enter it. You could use it to build wind tunnels or zero gravity areas without writing a single line of code.
 
@@ -66,7 +66,7 @@ The physics volume is able to manipulate rigid bodies that enter it. You could u
 |ZeroGravity|Disables gravity on the rigid body while inside the volume, enables it on exit.|
 |ZeroGravityRestore|Disables gravity on the rigid body while inside the volume, restores the original gravity settings on exit.|
 
-# Trigger Volume
+## Trigger Volume
 
 The trigger volume calls Unity Events when colliders enter, stay inside of or exit the volume.
 
