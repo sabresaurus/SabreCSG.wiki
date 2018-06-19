@@ -22,10 +22,12 @@ The second part is the component itself that will be active during play (e.g. `S
 
 # Physics Volume
 
-The physics volume is able to manipulate rigid bodies that enter it.
+The physics volume is able to manipulate rigid bodies that enter it. You could use it to build wind tunnels or zero gravity areas without writing a single line of code.
 
 <p align="center"><img src="images/brush-volumes/brush-volumes-intro-1.gif" /></p>
 <p align="center"><i>Two physics volumes pushing a cube around</i></p>
+
+<br /><br />
 
 <p align="center"><img src="images/brush-volumes/brush-volumes-physics-1.png" /></p>
 <p align="center"><i>The physics volume inspector</i></p>
