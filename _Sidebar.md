@@ -15,13 +15,13 @@
 
 **Primitive Brushes**
 * [Volumes](./Brush-Volumes)
+* [Properties](./Brush-Properties)
 
 **Compound Brushes**
 * [2D Shape Editor](./2D-Shape-Editor)
 
 **Resources**
 * [Build Settings](./Build-Settings)
-* [Brush Properties](./Brush-Properties)
 * [Toolbar](./Toolbar)
 * [Keyboard Shortcuts](./Keyboard-Shortcuts)
 * [Extensions](./Extensions)
