@@ -12,14 +12,6 @@ Select a primitive brush like a "Cube Brush (2 x 2 x 2)" and in the mode of "Add
 
 You can change the brush mode back to "Add" or "Subtract", you can clip volumes in half, it all works like you'd expect.
 
-# Technical Overview
-
-Primitive brushes must be convex. Unity's mesh collider with "Is Trigger" enabled requires meshes to be convex. This shared rule makes brushes a perfect candidate to define areas of space. The brush volumes generate a game object with a mesh collider trigger using the brush as the mesh.
-
-Each volume type comes in two parts. The first part is an editor script that contains a custom inspector and code to add components to the built volume game objects (e.g. `Sabresaurus.SabreCSG.Volumes.TriggerVolume`, inherits from `Sabresaurus.SabreCSG.Volume`).
-
-The second part is the component itself that will be active during play (e.g. `Sabresaurus.SabreCSG.Volumes.TriggerVolumeComponent`) which is an ordinary `MonoBehaviour` that receives `OnTriggerEnter` events by Unity because there is a mesh collider trigger.
-
 # Physics Volume
 
 The physics volume is able to manipulate rigid bodies that enter it. You could use it to build wind tunnels or zero gravity areas without writing a single line of code.
@@ -78,4 +70,12 @@ The trigger volume calls Unity Events when colliders enter, stay inside of or ex
 For example, this trigger will have the "Main Camera", "Look At" the "Cube" while some collider is inside of the volume. This is called every frame and is a great way to create [a cinematic experience](https://twitter.com/Henry00IS/status/1008840117539262464) without writing any code:
 
 <p align="center"><img src="images/brush-volumes/brush-volumes-trigger-2.png" /></p>
-<p align="center"><i>An event that has the camera look at a cube</i></p>
+<p align="center"><i>An event that has the camera looking at a cube</i></p>
+
+# Technical Overview
+
+Primitive brushes must be convex. Unity's mesh collider with "Is Trigger" enabled requires meshes to be convex. This shared rule makes brushes a perfect candidate to define areas of space. The brush volumes generate a game object with a mesh collider trigger using the brush as the mesh.
+
+Each volume type comes in two parts. The first part is an editor script that contains a custom inspector and code to add components to the built volume game objects (e.g. `Sabresaurus.SabreCSG.Volumes.TriggerVolume`, inherits from `Sabresaurus.SabreCSG.Volume`).
+
+The second part is the component itself that will be active during play (e.g. `Sabresaurus.SabreCSG.Volumes.TriggerVolumeComponent`) which is an ordinary `MonoBehaviour` that receives `OnTriggerEnter` events by Unity because there is a mesh collider trigger.
