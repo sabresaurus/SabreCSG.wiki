@@ -67,3 +67,15 @@ The physics volume is able to manipulate rigid bodies that enter it. You could u
 |Disable|Disables gravity on the rigid body.|
 |ZeroGravity|Disables gravity on the rigid body while inside the volume, enables it on exit.|
 |ZeroGravityRestore|Disables gravity on the rigid body while inside the volume, restores the original gravity settings on exit.|
+
+# Trigger Volume
+
+The trigger volume calls Unity Events when colliders enter, stay inside of or exit the volume.
+
+<p align="center"><img src="images/brush-volumes/brush-volumes-trigger-1.png" /></p>
+<p align="center"><i>The trigger volume inspector</i></p>
+
+For example, this trigger will have the "Main Camera", "Look At" the "Cube" while some collider is inside of the volume. This is called every frame and is a great way to create [a cinematic experience](https://twitter.com/Henry00IS/status/1008840117539262464) without writing any code:
+
+<p align="center"><img src="images/brush-volumes/brush-volumes-trigger-2.png" /></p>
+<p align="center"><i>An event that has the camera look at a cube</i></p>
