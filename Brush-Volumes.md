@@ -201,6 +201,6 @@ namespace MyGame
 
 Don't forget, a rigid body has to fall into the trigger volume in order to have the message be printed to the console!
 
-# Detecting All Colliders
+## Detecting Colliders
 
-If you need to detect any collider and not just rigid bodies, add a `Rigidbody` component to your volume and set `Rigidbody.isKinematic` to `true`. This will give triggers the ability to detect colliders.
+If you need to detect any collider and not just rigid bodies, add a `Rigidbody` component to your volume and set `Rigidbody.isKinematic` to `true`. This will give triggers the ability to detect colliders. It does not physically interact with the scene.
