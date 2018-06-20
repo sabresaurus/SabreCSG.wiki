@@ -1,3 +1,3 @@
 For more information visit the official [http://sabrecsg.com/](http://sabrecsg.com/) website, or join the official discord server:
 
-[![Join the Official SabreCSG Discord Server](https://github.com/sabresaurus/SabreCSG/wiki/images/home/home-button-2.png)](https://discord.gg/pFAS5rK)
+<a href="https://discord.gg/pFAS5rK" title="Join the Official SabreCSG Discord Server"><p align="center"><img src="images/home/home-button-2.png" /></p></a>
