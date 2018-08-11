@@ -73,3 +73,14 @@ In addition you can create new edges by selecting two edges and clicking the spl
 
 <p align="center"><img src="images/brush-tools-vertex-9.gif" /></p>
 <p align="center"><i>Splitting two edges to create a new edge</i></p>
+
+# Chamfer Edges
+
+The Chamfer tool allows you to create chamfered or beveled corners to brush geometry. A chamfer is an effect that smooths out edges and corners. Chamfers are useful for giving realism to non-organic models. In the real world, the blunt edges on objects catch the light and change the shading around the edges. This gives a solid, realistic look, as opposed to un-chamfered objects which can look too perfect.
+
+You can right-click the "Chamfer" button to open a tool settings popup window. The distance defines how deep the chamfer digs into the brush. Having "0.1" means it will round the edge 10cm into the brush. The amount of iterations determines how detailed the chamfer is (e.g. 1 is a simple bevel).
+
+Please keep in mind that this tool uses clipping planes to slice off corners. These cuts could possibly affect portions of the brush that are not directly related to the edge (for example, if you split an edge and chamfer one side of it, the other side will also be affected).
+
+<p align="center"><img src="images/brush-tools-vertex/brush-tools-vertex-chamfer-1.gif" /></p>
+<p align="center"><i>Chamfering some edges of a cube</i></p>
