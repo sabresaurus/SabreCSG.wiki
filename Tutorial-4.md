@@ -1,0 +1,2 @@
+# CSG Best Practices
+While Constructive Solid Geometry may be easy to understand and use, there are several important considerations to take into account while designing a level. They are common mistakes that can potentially lead to very high polygon counts and extremely slow rebuilds.
