@@ -1,6 +1,4 @@
-**This document is a Request For Comment. Once agreed it will be reposted without the RFC label and this version archived.**
-
-
+**This document is a Request For Comments. Once agreed it will be reposted without the RFC label and this version archived. Please direct comments to the SabreCSG Discord or by emailing barnaby@sabresaurus.com**
 
 SabreCSG is MIT licensed open-source software that is designed to be extendable. It is acknowledged that some developers may release commercial extensions for SabreCSG, such as on the Unity Asset Store. To help avoid user confusion with regard to the open-source core and extensions which may be free or commercial these guidelines establish a common set of logos and terminology that developers are encouraged to use so that it's clear to users that an extension is independent of the core library.
 
