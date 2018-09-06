@@ -26,3 +26,6 @@
 * [Keyboard Shortcuts](./Keyboard-Shortcuts)
 * [Extensions](./Extensions)
 * [FAQ](./FAQ)
+
+**Requests for comments**
+* [RFC Extension Guidelines](./RFC---Extension-Guidelines)
