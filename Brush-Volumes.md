@@ -17,6 +17,7 @@ You can change the brush mode back to "Add" or "Subtract", you can clip volumes 
 SabreCSG comes shipped with a couple generic use-case volume types. You can find more specialized volumes here:
 
 **_Daniel Cornelius - SabreCSG Volume Addons - GitHub_ - [Visit](https://github.com/Kerfuffles/SabreCSG-Volume-Addons)**<br />
+**_00Laboratories - Volumetric Audio for SabreCSG - Unity Asset Store_ - [Visit](https://assetstore.unity.com/packages/tools/audio/volumetric-audio-for-sabrecsg-127989)**<br />
 
 ## Physics Volume
 
