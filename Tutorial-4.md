@@ -6,3 +6,6 @@ When two additive brushes intersect each other, the interior polygons are remove
 
 # NoCSG
 This brush mode disables all CSG behavior. Some editors call them "semi-solids", "detail brushes" or "func_detail". If the boxes on the floor are set to be NoCSG, the floor will no longer be affected by them and no holes are created. However, the bottom polygons of the boxes do not get removed either. You should exclude these faces manually to get the most optimal result.
+
+Todo:
+* Multiple CSG Models alternative to NoCSG brushes.
