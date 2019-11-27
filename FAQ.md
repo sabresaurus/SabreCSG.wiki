@@ -8,7 +8,7 @@ There’s a [great video](https://www.youtube.com/watch?v=6ubu76gEvM8) by Joe Wi
 
 ### What Unity versions are supported?
 
-Unity 5.3.0f4 to Unity 2017.3.1 or higher. It could be that we accidentally use a feature or two not available in older Unity versions even though we actively try to keep it compatible. If this is the case please [open a new issue](https://github.com/sabresaurus/SabreCSG/issues/new) and let us know what's wrong.
+Unity 5.3.0f4 to Unity 2019.2.13f1 or higher. It could be that we accidentally use a feature or two not available in older Unity versions even though we actively try to keep it compatible. If this is the case please [open a new issue](https://github.com/sabresaurus/SabreCSG/issues/new) and let us know what's wrong.
 
 ### Can geometry built in SabreCSG be exported?
 
