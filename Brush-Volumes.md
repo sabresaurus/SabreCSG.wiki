@@ -84,7 +84,7 @@ For example, this trigger will have the "Main Camera", "Look At" the "Cube" whil
 
 ## Volumetric Audio Volume
 
-# Volumetric Audio Introduction
+### Volumetric Audio Introduction
 
 The problem with default Unity audio sources is that they are emitting sound from a fixed position. If you have a large sewer pipe with water streaming through it you should be able to hear it coming from the sewer pipe itself no matter where you stand. By default you’d have to place multiple sound sources and then it may appear to come from the side as illustrated in this image:
 
@@ -116,13 +116,13 @@ Volumetric Audio solves this problem by having a sound source that follows the p
 |Spatial 2D Distance|The spatial 2D distance affects the distance from the volume before the volumetric sound fully transitions to 2D (inner radius).|
 |Spatial 3D Distance|The spatial 3D distance affects the distance from the volume before the volumetric sound fully transitions to 3D (outer radius).|
 
-# Playing Some Volumetric Sound
+### Playing Some Volumetric Sound
 
 To immediately hear the amazing volumetric sound all you have to do is assign the “Audio Clip” in the inspector.
 
 <p align="center"><img src="images/brush-volumes/volumetric-audio-1.png" /></p>
 
-# Live In-Editor Audio Preview
+### Live In-Editor Audio Preview
 
 You do not have to enter play mode as this extension features live audio preview in the editor. It’s important that you disable/enable the scene view audio icon often as it tends to be a little buggy, this is not our fault.
 
@@ -132,15 +132,15 @@ If you wish to mute the audio you must use the “Mute Audio” button in the Ga
 
 <p align="center"><img src="images/brush-volumes/volumetric-audio-14.png" /></p>
 
-# Hot Reloading Support
+### Hot Reloading Support
 
 C# recompilations during play are fully supported.
 
-# Visualize Volumetric Audio Source
+### Visualize Volumetric Audio Source
 
 When you have the Volumetric Audio Volume brush selected you can see several spheres, blue, red and possibly even green. In the center of them is the audio source (it doesn’t have the usual speaker horn icon). When you fly around in the scene you can see that it tries to follow you and when you enter the volume you will be inside of the spheres. The next chapter will go into more details on what these spheres mean.
 
-# Spatial 2D and 3D Distance
+### Spatial 2D and 3D Distance
 
 The spatial 3D distance is indicated by the red sphere around the volumetric audio source. When the audio listener is outside of this sphere the sound will be completely 3D (usually changed using the “Spatial Blend” property in the inspector) and will appear to come from a point in space.
 
@@ -152,7 +152,7 @@ Similar to how the audio fades away when you get further away from it as indicat
 
 <p align="center"><img src="images/brush-volumes/volumetric-audio-7.png" /></p>
 
-# Combining Volumes
+### Combining Volumes
 
 You can combine multiple volumetric audio volumes together so that they will share the same audio source. This is useful for complex shapes like pipelines that shouldn't play the same sound multiple times at every twist and turn (SabreCSG only supports convex shapes so a pipeline would have to exist out of multiple brushes). To begin, simply parent volumetric audio volumes that you wish to combine under this one in the hierarchy.
 
